@@ -26,7 +26,7 @@ To make the AI accessible, the fine-tuned model is deployed locally using a **Gr
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/YOUR_USERNAME/distilbert-sentiment-analysis-movie-review.git](https://github.com/YOUR_USERNAME/distilbert-sentiment-analysis-movie-review.git)
+git clone [https://github.com/Selininan/distilbert-sentiment-analysis-movie-review.git](https://github.com/YOUR_USERNAME/distilbert-sentiment-analysis-movie-review.git)
 cd distilbert-sentiment-analysis-movie-review
 2. Install Dependencies
 Ensure you have Python 3.x installed. Run the following command to install the required libraries:
