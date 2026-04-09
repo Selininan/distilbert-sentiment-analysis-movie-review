@@ -1,5 +1,6 @@
 # distilbert-sentiment-analysis-movie-review
 # 🎬 DistilBERT Sentiment Analysis for Movie Reviews
+DATASET LINK THAT YOU CAN DOWNLOAD SAFELY : https://www.kaggle.com/datasets/mantri7/imdb-movie-reviews-dataset
 
 ![Python](https://img.shields.io/badge/python-3.x-blue.svg)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers-orange.svg)
