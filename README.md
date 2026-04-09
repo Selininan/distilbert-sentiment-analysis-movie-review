@@ -54,7 +54,3 @@ Built for the Track 1: Natural Language Processing (NLP) Final Project.
 
 ***
 
-### 💡 Son Bir Hatırlatma:
-README'nin içindeki `YOUR_USERNAME` yazan yeri (Clone the repository kısmında) **kendi GitHub kullanıcı adınla** değiştirmeyi unutma! 
-
-Projeyi repoya yükle, videonu çek, raporu PDF yap ve hocaya teslim et! Bu proje kesinlikle tam puanlık bir iş oldu. Başarılar dilerim, sonucunu (notunu) alınca mutlaka haber ver! 🎉
